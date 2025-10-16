@@ -1,0 +1,242 @@
+.radiation-section {
+    font-family: Arial, sans-serif;
+    color: #000;
+}
+
+/* Banner Section */
+
+.banner-section {
+    /* background-color: #3677c6; */
+    background-image: url('../assets/Mask.png');
+    /* Optional: you can add background image if needed */
+    background-size: cover;
+    background-position: center center;
+    padding: 60px 0;
+    height: 518px;
+}
+
+.banner-title {
+    font-family: Open Sans;
+    font-weight: 400;
+    /* font-style: Regular; */
+    font-size: 52px;
+    /* leading-trim: NONE; */
+    line-height: 72px;
+    letter-spacing: 0%;
+    text-align: center;
+}
+
+.banner-title strong {
+    font-family: Open Sans;
+    font-weight: 700;
+    font-style: Bold;
+    font-size: 52px;
+
+    line-height: 72px;
+    letter-spacing: 0%;
+    text-align: center;
+}
+
+.banner-subtitle {
+    font-family: Open Sans;
+    font-weight: 400;
+    /* font-style: Regular; */
+    font-size: 20px;
+
+    line-height: 32px;
+    letter-spacing: 0%;
+    text-align: center;
+}
+
+/* Content Section */
+.content {
+    background-color: #ffffff;
+    position: relative;
+    display: flex;
+    /* justify-content: center; */
+}
+
+.blue-sec {
+    width: 65%;
+    background-color: rgba(235, 246, 255, 1);
+    border-top-right-radius: 100px;
+    padding: 60px 50px 180px;
+    /* extra bottom padding for images */
+    position: relative;
+    /* overflow: hidden; */
+}
+
+.content-title {
+    font-family: Open Sans;
+    font-weight: 700;
+    font-style: Bold;
+    font-size: 52px;
+    line-height: 68px;
+    letter-spacing: 0%;
+}
+
+.content-text {
+    font-family: Open Sans;
+    font-weight: 400;
+    font-style: Regular;
+    font-size: 20px;
+    line-height: 32px;
+    letter-spacing: 0%;
+}
+
+/* image layout at bottom */
+.sideImg {
+    position: absolute;
+    top: 70%;
+    left: 70%;
+    transform: translateX(-50%);
+    display: flex;
+    justify-content: center;
+    gap: 30px;
+    width: 100%;
+    z-index: 999;
+}
+
+.sideImg img {
+    width: 800px;
+    height: 464;
+    opacity: 1;
+    border-radius: 12px;
+    box-shadow: 0 4px 15px rgba(0, 0, 0, 0.1);
+}
+
+
+/* -------------------- Responsive -------------------- */
+
+/* Tablet and small screens */
+@media (max-width: 1024px) {
+    .blue-sec {
+        width: 90%;
+        padding: 40px 30px 120px;
+        border-top-right-radius: 50px;
+    }
+
+    .sideImg {
+        top: 65%;
+        left: 50%;
+        transform: translateX(-50%);
+        gap: 20px;
+        flex-wrap: wrap;
+    }
+
+    .sideImg img {
+        width: 90%;
+        /* scale down images */
+        max-width: 350px;
+        height: auto;
+    }
+}
+
+/* Mobile screens: 768px */
+@media (max-width: 768px) {
+    .banner-section {
+        padding: 40px 20px;
+        height: auto;
+    }
+
+    .banner-title {
+        font-size: 36px;
+        line-height: 48px;
+    }
+
+    .banner-title strong {
+        font-size: 36px;
+        line-height: 48px;
+    }
+
+    .banner-subtitle {
+        font-size: 16px;
+        line-height: 28px;
+    }
+
+    .blue-sec {
+        width: 95%;
+        padding: 30px 20px 100px;
+        border-top-right-radius: 30px;
+    }
+
+    .content-title {
+        font-size: 32px;
+        line-height: 44px;
+    }
+
+    .content-text {
+        font-size: 16px;
+        line-height: 28px;
+    }
+
+    .sideImg {
+        top: 65%;
+        left: 50%;
+        transform: translateX(-50%);
+        gap: 15px;
+        flex-direction: column;
+    }
+
+    .sideImg img {
+        width: 100%;
+        max-width: 300px;
+        height: auto;
+    }
+}
+
+/* Ultra-small screens: 375px */
+@media (max-width: 400px) {
+    .banner-section {
+        padding: 30px 15px;
+    }
+
+    .banner-title {
+        font-size: 28px;
+        line-height: 36px;
+    }
+
+    .banner-title strong {
+        font-size: 28px;
+        line-height: 36px;
+    }
+
+    .banner-subtitle {
+        font-size: 14px;
+        line-height: 22px;
+    }
+
+    .blue-sec {
+        width: 100%;
+        padding: 20px 15px 80px;
+        border-top-right-radius: 20px;
+    }
+
+    .content-title {
+        font-size: 24px;
+        line-height: 32px;
+    }
+
+    .content-text {
+        font-size: 14px;
+        line-height: 24px;
+    }
+
+    .sideImg {
+        position: relative;
+        /* change from absolute to relative */
+        top: auto;
+        left: auto;
+        transform: none;
+        flex-direction: column;
+        align-items: center;
+        gap: 10px;
+        margin-top: 20px;
+    }
+
+    .sideImg img {
+        width: 90%;
+        max-width: 250px;
+        height: auto;
+    }
+}

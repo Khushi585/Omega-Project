@@ -1,0 +1,344 @@
+.risk-trublock-section {
+    font-family: Arial, sans-serif;
+    color: #002f5d;
+}
+
+/* Risk Section */
+.risk-section {
+    padding-top: 100px;
+}
+
+/* Titles */
+.risk-title {
+    font-weight: 700;
+    font-size: 18px;
+    margin-bottom: 10px;
+}
+
+/* Risk Boxes */
+.risk-box {
+    background: #fff;
+    border: 1px solid #ccc;
+    max-width: 320px;
+}
+
+.risk-box-header {
+    font-weight: 700;
+    font-size: 14px;
+    padding: 8px 12px;
+    background-color: rgba(0, 51, 102, 1);
+    border-radius: 6px 6px 0 0;
+}
+
+.risk-box-subheader {
+    font-weight: 700;
+    font-size: 20px;
+    color: rgba(0, 51, 102, 1);
+    padding: 6px 12px 0 12px;
+}
+
+.risk-box-body {
+    font-weight: 400;
+    font-size: 13px;
+    color: #555;
+    padding-bottom: 12px;
+}
+
+/* Risk Image Container */
+.risk-image-container {
+    position: relative;
+    max-width: 230px;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+}
+
+.patient-split-image {
+    width: 230px;
+    height: auto;
+    user-select: none;
+    pointer-events: none;
+    display: block;
+    border-radius: 6px;
+}
+
+/* Play Button */
+.play-button {
+    position: absolute;
+    top: 50%;
+    left: 50%;
+    transform: translate(-50%, -50%);
+    width: 40px;
+    height: 40px;
+    background-color: rgba(0, 51, 102, 1);
+    border-radius: 50%;
+    cursor: pointer;
+    box-shadow: 0px 0px 8px rgba(0, 51, 102, 1);
+    display: flex;
+    justify-content: center;
+    align-items: center;
+}
+
+.play-button .triangle {
+    width: 0;
+    height: 0;
+    border-left: 14px solid white;
+    border-top: 8px solid transparent;
+    border-bottom: 8px solid transparent;
+    margin-left: 2px;
+}
+
+/* SVG arrows */
+.arrows-svg {
+    position: absolute;
+    top: 0;
+    left: 50%;
+    width: 200px;
+    height: 120px;
+    overflow: visible;
+    pointer-events: none;
+}
+
+/* Citation Text */
+.citation-text {
+    font-size: 9.5px;
+    color: #666;
+    max-width: 1100px;
+    margin: 0 auto;
+    line-height: 1.3;
+    padding: 10px 0;
+}
+
+/* TruBlock Section */
+.trublock-section {
+    min-height: 320px;
+    background-color: rgba(0, 51, 102, 1)
+}
+
+.trublock-left {
+    background-color: rgba(0, 51, 102, 1);
+    ;
+    color: #fff;
+}
+
+.trublock-title {
+    font-family: Open Sans;
+    font-weight: 400;
+    font-style: Regular;
+    font-size: 42px;
+    line-height: 54px;
+    letter-spacing: 0%;
+}
+
+.trublock-text {
+    font-family: Open Sans;
+    font-weight: 400;
+    font-style: Regular;
+    font-size: 20px;
+    line-height: 32px;
+    letter-spacing: 0%;
+}
+
+/* TruBlock Image */
+.trublock-right {
+    overflow: hidden;
+}
+
+.trublock-image {
+    object-fit: cover;
+    height: 100%;
+    user-select: none;
+}
+
+
+/* ------------------ Responsive ------------------ */
+
+/* Medium screens: tablets */
+@media (max-width: 1024px) {
+    .risk-top {
+        flex-direction: column;
+        align-items: center;
+        gap: 30px;
+    }
+
+    .risk-side {
+        flex: none;
+        width: 90%;
+    }
+
+    .risk-image-container {
+        max-width: 300px;
+        margin: 20px 0;
+    }
+
+    .patient-split-image {
+        width: 100%;
+        height: auto;
+    }
+
+    .arrows-svg {
+        width: 150px;
+        height: 90px;
+    }
+
+    .trublock-section {
+        flex-direction: column;
+        min-height: auto;
+    }
+
+    .trublock-left,
+    .trublock-right {
+        width: 100%;
+        padding: 20px;
+    }
+
+    .trublock-image {
+        width: 100%;
+        height: auto;
+    }
+}
+
+/* Small screens: mobile */
+@media (max-width: 768px) {
+    .risk-title {
+        font-size: 16px;
+    }
+
+    .risk-box-header {
+        font-size: 13px;
+        padding: 6px 10px;
+    }
+
+    .risk-box-subheader {
+        font-size: 18px;
+    }
+
+    .risk-box-body {
+        font-size: 12px;
+    }
+
+    .risk-image-container {
+        max-width: 200px;
+    }
+
+    .patient-split-image {
+        width: 100%;
+        height: auto;
+    }
+
+    .arrows-svg {
+        width: 120px;
+        height: 80px;
+    }
+
+    .citation-text {
+        font-size: 8px;
+        padding: 8px 10px;
+    }
+
+    .trublock-title {
+        font-size: 32px;
+        line-height: 44px;
+    }
+
+    .trublock-text {
+        font-size: 16px;
+        line-height: 28px;
+    }
+
+    .trublock-left {
+        padding: 15px 20px;
+    }
+
+    .trublock-right {
+        padding: 10px 20px;
+    }
+
+    .trublock-image {
+        height: auto;
+    }
+}
+
+/* Ultra-small screens: 375px */
+@media (max-width: 400px) {
+    .risk-top {
+        flex-direction: column;
+        align-items: center;
+        gap: 20px;
+    }
+
+    .risk-side {
+        width: 100%;
+        padding: 10px 15px;
+    }
+
+    .risk-box {
+        max-width: 100%;
+    }
+
+    .risk-image-container {
+        position: relative;
+        top: auto;
+        left: auto;
+        transform: none;
+        max-width: 180px;
+        margin: 15px 0;
+    }
+
+    .patient-split-image {
+        width: 100%;
+        height: auto;
+    }
+
+    .arrows-svg {
+        width: 100px;
+        height: 60px;
+    }
+
+    .risk-title {
+        font-size: 14px;
+    }
+
+    .risk-box-header {
+        font-size: 12px;
+        padding: 5px 8px;
+    }
+
+    .risk-box-subheader {
+        font-size: 16px;
+    }
+
+    .risk-box-body {
+        font-size: 11px;
+    }
+
+    .citation-text {
+        font-size: 7px;
+        padding: 5px 10px;
+    }
+
+    .trublock-section {
+        flex-direction: column;
+    }
+
+    .trublock-left,
+    .trublock-right {
+        width: 100%;
+        padding: 15px 10px;
+    }
+
+    .trublock-title {
+        font-size: 28px;
+        line-height: 36px;
+    }
+
+    .trublock-text {
+        font-size: 14px;
+        line-height: 24px;
+    }
+
+    .trublock-image {
+        width: 100%;
+        height: auto;
+    }
+}
